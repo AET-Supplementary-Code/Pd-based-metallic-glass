@@ -12,7 +12,7 @@ edge_volume_limit = 100;
 type3_fraction = 0.18;
 target_cn = [13.5, 11.5]; % Type 1 and type 2 coordination centers.
 max_iterations = 100;
-seed = 701677; % seed
+seed = 701677; % seed   
 
 %% Read the Voronoi table and select type 3 atoms
 addpath(fullfile(fileparts(mfilename('fullpath')), 'src'));
